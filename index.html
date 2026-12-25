@@ -1,47 +1,62 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Mera Pehla Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dilkush ka Portfolio</title>
     <style>
         body {
             background-color: #f0f4f8;
             font-family: Arial, sans-serif;
             text-align: center;
+            margin: 0;
+            padding: 20px;
         }
         h1 {
             color: #2c5282;
         }
         p {
-            font-size: 20px;
+            font-size: 18px;
         }
         ul {
-           list-style: none;
-           padding: 0;
- }
+            list-style: none;
+            padding: 0;
+        }
+        .card {
+            background-color: white;
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        }
     </style>
 </head>
 <body>
-    <h1>Namaste, main Dilkush hoon</h1>
-    <p>Main Python aur web development seekh raha hoon.</p>
+    <div class="card">
+        <h1>Namaste, main Dilkush hoon</h1>
+        <p>Main Python aur web development seekh raha hoon.</p>
+    </div>
 
-    <h2>Meri Skills</h2>
-    <ul>
-        <li>Python</li>
-        <li>Git aur GitHub</li>
-        <li>HTML aur CSS (seekh raha hoon)</li>
-    </ul>
+    <div class="card">
+        <h2>Meri Skills</h2>
+        <ul>
+            <li>Python</li>
+            <li>Git aur GitHub</li>
+            <li>HTML aur CSS (seekh raha hoon)</li>
+        </ul>
+    </div>
 
-    <h2>Mere Projects</h2>
-    <ul>
-        <li><b>Calculator</b>: jod, ghata, guna, bhaag</li>
-        <li><b>Guessing Game</b>: number pakadne ka game</li>
-        <li><b>To-Do List</b>: kaam jodo aur hatao</li>
-        <li><b>Contact Book</b>: contacts file mein save hote hain</li>
-    </ul>
-
-    <p>
-        Mere projects dekho:
-        <a href="https://github.com/dilkushsingh3-sketch/My_First-python-code">GitHub par</a>
-    </p>
+    <div class="card">
+        <h2>Mere Projects</h2>
+        <ul>
+            <li><b>Calculator</b>: jod, ghata, guna, bhaag</li>
+            <li><b>Guessing Game</b>: number pakadne ka game</li>
+            <li><b>To-Do List</b>: kaam jodo aur hatao</li>
+            <li><b>Contact Book</b>: contacts file mein save hote hain</li>
+        </ul>
+        <p>
+            <a href="https://github.com/dilkushsingh3-sketch/My_First-python-code">GitHub par dekho</a>
+        </p>
+    </div>
 </body>
 </html>
