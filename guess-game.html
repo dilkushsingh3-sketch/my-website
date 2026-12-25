@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Guessing Game</title>
+</head>
+<body style="text-align:center; font-family: Arial;">
+    <h1>Number Guessing Game</h1>
+    <p>Main 1 se 100 ke beech ek number soch raha hoon.</p>
+
+    <input type="number" id="guess" placeholder="Guess karo">
+    <button onclick="check()">Check</button>
+
+    <h2 id="message"></h2>
+    <p>Koshishein: <span id="tries">0</span></p>
+
+    <script>
+        let number = Math.floor(Math.random() * 100) + 1;
+        let tries = 0;
+
+        function check() {
+            let guess = Number(document.getElementById("guess").value);
+            tries = tries + 1;
+            document.getElementById("tries").innerText = tries;
+
+            let msg = document.getElementById("message");
+
+            if (guess === number) {
+                msg.innerText = "Sahi! Aap " + tries + " baar mein jeete!";
+            } else if (guess < number) {
+                msg.innerText = "Number isse BADA hai, upar jao";
+            } else {
+                msg.innerText = "Number isse CHHOTA hai, neeche jao";
+            }
+        }
+    </script>
+</body>
+</html>
